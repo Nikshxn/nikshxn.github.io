@@ -44,12 +44,14 @@ function generateStory() {
   let newStory = returnRandomStoryString();
   if (customName.value !== "") {
     const name = customName.value;
-    storyText = storyText.replace("Bob", name);
+    newStory = newStory.replace("Bob", name);
   }
 
   if (document.getElementById("uk").checked) {
     const weight = Math.round(300/14) + " stone";
-    const temperature = Math.round((94-32) * 5/9) + " degrees Celsius";
+    const temperature = Math.round((94-32) * 5/9) + "Celsius";
+    newStory = newStory.replace("94 Fahrenheit", temperature);
+    newStory = newStory.replace("300 pounds", weight);
   }
 
   // TODO: replace "" with the correct expression
