@@ -24,6 +24,7 @@ const places = ["the soup kitchen", "Disneyland", "the White House"];
 const events = ["spontaneously combusted", "melted into a puddle on the sidewalk", "turned into a slug and slithered away"];
 
 // Partial return random string function 
+// Wrote a let statement as a string to hold the story text and return it at the end of the function. 
 
 function returnRandomStoryString() {
   const randomCharacter = randomValueFromArray(characters);
@@ -40,16 +41,19 @@ function returnRandomStoryString() {
 generateBtn.addEventListener("click", generateStory);
 
 function generateStory() {
+  let newStory = returnRandomStoryString();
   if (customName.value !== "") {
     const name = customName.value;
+    storyText = storyText.replace("Bob", name);
   }
 
   if (document.getElementById("uk").checked) {
-    const weight = Math.round(300);
-    const temperature = Math.round(94);
+    const weight = Math.round(300/14) + " stone";
+    const temperature = Math.round((94-32) * 5/9) + " degrees Celsius";
   }
 
   // TODO: replace "" with the correct expression
-  story.textContent = "";
+  story.textContent = newStory;
   story.style.visibility = "visible";
 }
+
