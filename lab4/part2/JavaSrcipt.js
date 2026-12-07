@@ -15,11 +15,11 @@ const overlay = document.querySelector(".overlay");
 // Made an array of image objects with src and alt properties
 
 const images = [ 
-    { src: "images/image1.jpg", alt: "Close-up of a Human Eye" },
-    { src: "images/image2.jpg", alt: "Rock that Looks like a Wave" },
-    { src: "images/image3.jpg", alt: "Purple and White Pansies" },
-    { src: "images/image4.jpg", alt: "Section of Wall from a Pharaoh's Tomb" },
-    { src: "images/image5.jpg", alt: "Large Moth on a Leaf" }
+    { filename: "pic1.jpg", alt: "Close-up of a Human Eye" },
+    { filename: "pic2.jpg", alt: "Rock that Looks like a Wave" },
+    { filename: "pic3.jpg", alt: "Purple and White Pansies" },
+    { filename: "pic4.jpg", alt: "Section of Wall from a Pharaoh's Tomb" },
+    { filename: "pic5.jpg", alt: "Large Moth on a Leaf" }
 ]
 
 // Looping through the images array to create thumbnail images and append them to the thumbBar.
