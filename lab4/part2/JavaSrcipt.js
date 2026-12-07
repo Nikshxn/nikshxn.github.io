@@ -11,3 +11,13 @@ const thumbBar = document.querySelector(".thumb-bar");
 
 const btn = document.querySelector("button");
 const overlay = document.querySelector(".overlay");
+
+// Looping through the 5 images as an array.
+
+const images = [ 
+    { src: "images/image1.jpg", alt: "Image 1" },
+    { src: "images/image2.jpg", alt: "Image 2" },
+    { src: "images/image3.jpg", alt: "Image 3" },
+    { src: "images/image4.jpg", alt: "Image 4" },
+    { src: "images/image5.jpg", alt: "Image 5" }
+]
