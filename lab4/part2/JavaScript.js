@@ -2,7 +2,7 @@
 Name: Nikshan Mesiyas David
 File: Assignment_4_Image_Gallery
 Date: Friday, December 04, 2026
-Brief Discription: Assignment 4 - This is the JavaScript file for Assignment 4 Part 1. It contains the coding for fuctionality of the 
+Brief Discription: Assignment 4 - This is the JavaScript file for Assignment 4 Part 2. It contains the coding for fuctionality of the 
 Image Gallery website.
 */
 
@@ -44,3 +44,22 @@ newImage.addEventListener("keydown", (e) => {
 });
 }
 
+// Function to update the displayed image when a thumbnail is clicked.
+function updateDisplayedImage(e) {
+    displayedImage.src = e.target.src;
+    displayedImage.alt = e.target.alt;
+}
+
+//Function to change from dark to light mode and vis versa. 
+btn.addEventListener("click", () => {
+    if (btn.getAttribute("class") === "dark") {
+        btn.textContent = "Light Mode";
+overlay.style.backgroundColor = "rgba(0, 0, 0, 0.5)";
+        btn.setAttribute("class", "light");
+    } else {
+        btn.textContent = "Dark Mode";
+        overlay.style.backgroundColor = "rgba(0, 0, 0, 0)";
+        btn.setAttribute("class", "dark");
+    }});
+
+    
