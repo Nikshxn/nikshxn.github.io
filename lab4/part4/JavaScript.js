@@ -20,6 +20,10 @@ function random(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 }
 
+//code to update the ball count display
+const para = document.querySelector("p");
+let ballCount = 0;
+
 // function to generate random RGB color value
 
 function randomRGB() {
@@ -152,6 +156,10 @@ class EvilCircle extends Shape {
 
             if (distance < this.size + ball.size) {
                 ball.exists = false;
+
+                // Decrementing the ball count and updating the display.
+                ballCount--;
+                para.textContent = `Ball Count: ${ballCount}`;
                }
              }                       
            }   
@@ -184,6 +192,10 @@ while (balls.length < 25) {
   );
 
   balls.push(ball);
+
+// Incrementing the ball count and updating the display.
+  count++;
+  para.textContent = `Ball Count: ${count}`;
 }
 
 // Creating an instance of the EvilCircle class and adding it to the canvas.
