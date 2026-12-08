@@ -25,3 +25,16 @@ const images = [
 // Looping through the images array to create thumbnail images and append them to the thumbBar.
 
 const baseURL ="images/";
+
+// Code to loop through the images array.
+for (const image of images) {
+    const newImage = document.createElement("img");
+   newImage.src = baseURL + image.filename;
+    newImage.alt = image.alt; 
+    newImage.tabIndex = 0;
+
+// Make the thumbnail of the images.
+thumbBar.appendChild(newImage);
+
+});
+
