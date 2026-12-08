@@ -145,6 +145,7 @@ class EvilCircle extends Shape {
     if (this.y - this.size <= 0) {
       this.y = this.size;
     }
+}
 
     // Adding the collisionDetect method to the EvilCircle class to detect collisions with balls and remove them from the canvas.
     collisionDetect() {
@@ -166,16 +167,6 @@ class EvilCircle extends Shape {
          }
       }
 
-
-  draw() {
-    ctx.beginPath();
-    ctx.strokeStyle = this.color;
-    ctx.lineWidth = 4;
-    ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
-    ctx.stroke();
-  }
-}
-
 const balls = [];
 
 while (balls.length < 25) {
@@ -194,8 +185,8 @@ while (balls.length < 25) {
   balls.push(ball);
 
 // Incrementing the ball count and updating the display.
-  count++;
-  para.textContent = `Ball Count: ${count}`;
+  ballCount++;
+  para.textContent = `Ball Count: ${ballCount}`;
 }
 
 // Creating an instance of the EvilCircle class and adding it to the canvas.
