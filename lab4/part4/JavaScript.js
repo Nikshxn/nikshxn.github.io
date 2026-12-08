@@ -186,15 +186,28 @@ while (balls.length < 25) {
   balls.push(ball);
 }
 
+// Creating an instance of the EvilCircle class and adding it to the canvas.
+const evilCircle = new EvilCircle(
+  random(0 + 10, width - 10),
+  random(0 + 10, height - 10)
+);
+
 function loop() {
   ctx.fillStyle = "rgba(0, 0, 0, 0.25)";
   ctx.fillRect(0, 0, width, height);
 
   for (const ball of balls) {
-    ball.draw();
-    ball.update();
-    ball.collisionDetect();
+    if (ball.exists) {
+      ball.draw();
+      ball.update();
+      ball.collisionDetect();
+    }
   }
+
+  // Drawing and updating the EvilCircle instance.
+  evilCircle.draw();
+  evilCircle.checkBounds();
+  evilCircle.collisionDetect();
 
   requestAnimationFrame(loop);
 }
