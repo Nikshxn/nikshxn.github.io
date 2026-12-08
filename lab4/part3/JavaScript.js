@@ -70,6 +70,7 @@ class Ball {
 
 //Code to add multiple balls to the canvas.
 const balls = [];
+
 // Code to create 25 balls with random properties and add them to the balls array.  
 while (balls.length < 25) {
     const size = random(10, 20);
@@ -84,3 +85,17 @@ while (balls.length < 25) {
     balls.push(ball);
 }   
 
+// Code to create the animation loop that clears the canvas, draws and updates each ball
+function loop() {
+    ctx.fillStyle = "rgba(0, 0, 0, 0.25)";
+    ctx.fillRect(0, 0, width, height);
+
+    for (const ball of balls) {
+        ball.draw();
+        ball.update();
+    }
+
+    requestAnimationFrame(loop);
+}
+
+loop();
