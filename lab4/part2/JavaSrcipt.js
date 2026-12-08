@@ -23,7 +23,6 @@ const images = [
 ]
 
 // Looping through the images array to create thumbnail images and append them to the thumbBar.
-
 const baseURL ="images/";
 
 // Code to loop through the images array.
@@ -36,5 +35,12 @@ for (const image of images) {
 // Make the thumbnail of the images.
 thumbBar.appendChild(newImage);
 
+// Add event listener to the thumbnail images to change the displayed image when clicked.
+newImage.addEventListener("click", updateDisplayedImage);
+newImage.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+        updateDisplayedImage(e);
+    }
 });
+}
 
