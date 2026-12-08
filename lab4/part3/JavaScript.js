@@ -70,3 +70,17 @@ class Ball {
 
 //Code to add multiple balls to the canvas.
 const balls = [];
+// Code to create 25 balls with random properties and add them to the balls array.  
+while (balls.length < 25) {
+    const size = random(10, 20);
+    const ball = new Ball(
+        random(0 + size, width - size),
+        random(0 + size, height - size),
+        random(-7, 7),
+        random(-7, 7),
+        randomRGB(),
+        size
+    );
+    balls.push(ball);
+}   
+
