@@ -1,3 +1,11 @@
+/*
+Name: Nikshan Mesiyas David
+File: Assignment_4_Bouncing_Balls_Evil_Circle
+Date: Friday, December 04, 2026
+Brief Discription: Assignment 4 - This is the JavaScript file for Assignment 4 Part 4. It contains the coding for fuctionality of the 
+Bouncing Balls website.
+*/
+
 // set up canvas
 
 const canvas = document.querySelector("canvas");
