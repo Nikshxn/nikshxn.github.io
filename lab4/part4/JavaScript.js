@@ -115,6 +115,36 @@ class EvilCircle extends Shape {
     }); 
   }
 
+  //Making the evilCircle - stroked outline, 3 lineWdith, strokeStyle.
+  draw() {
+    ctx.beginPath();
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = this.color;
+    ctx.arc(this.x, this.y, this.size, 0, 2 * Math.PI);
+    ctx.stroke();
+  }
+
+  // Adding the checkBounds method to the EvilCircle class to ensure it stays within the canvas boundaries.
+  checkBounds() {
+    if (this.x + this.size >= width) {
+      this.x = width - this.size;
+    }
+
+    if (this.x - this.size <= 0) {
+      this.x = this.size;
+    }
+
+    if (this.y + this.size >= height) {
+      this.y = height - this.size;
+    }  
+
+    if (this.y - this.size <= 0) {
+      this.y = this.size;
+    }
+
+    // Adding the collisionDetect method to the EvilCircle class to detect collisions with balls and remove them from the canvas.
+    
+
 
   draw() {
     ctx.beginPath();
