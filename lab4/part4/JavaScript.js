@@ -143,7 +143,20 @@ class EvilCircle extends Shape {
     }
 
     // Adding the collisionDetect method to the EvilCircle class to detect collisions with balls and remove them from the canvas.
-    
+    collisionDetect() {
+      for (const ball of balls) {
+        if (ball.exists) {
+          const dx = this.x - ball.x;
+          const dy = this.y - ball.y;
+          const distance = Math.sqrt(dx * dx + dy * dy);    
+
+            if (distance < this.size + ball.size) {
+                ball.exists = false;
+               }
+             }                       
+           }   
+         }
+      }
 
 
   draw() {
