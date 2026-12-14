@@ -1,3 +1,11 @@
+/*
+Name: Nikshan Mesiyas David
+File: Assignment_5_main.js
+Date: Friday, December 14, 2026
+Brief Discription: Assignment 5 - This is the JavaScript file for Assignment 5 Part 1. It contains the coding for fuctionality of the 
+Accessibility assessment website (Welcome to our wildlife website).   
+*/
+
 // functionality for showing/hiding the comments section
 
 const showHideBtn = document.querySelector('.show-hide');
